@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagamento - Pet Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html">🐾 pet<span>garden</span></a>
+    <nav><a href="index.html">Início</a><a href="produtos.html">Produtos</a><a href="servicos.html">Serviços</a><a href="meus-pets.html">Meus Pets</a><a href="carrinho.html">🛒 <b id="cartCount">0</b></a></nav>
+  </header>
+
+  <main class="container">
+    <section class="page-heading"><small>FINALIZAÇÃO</small><h1>Pagamento</h1><p>Confira seus dados para concluir o pedido.</p></section>
+    <div class="payment-layout">
+      <form id="paymentForm" class="pet-form" novalidate>
+        <h2>Dados do comprador</h2>
+        <label>Nome completo<input id="buyerName" required></label>
+        <label>E-mail<input id="buyerEmail" type="email" required></label>
+        <label>Endereço<input id="buyerAddress" required></label>
+        <label>Forma de pagamento<select id="paymentMethod"><option>Cartão de crédito</option><option>Pix</option><option>Boleto</option></select></label>
+        <label>Número do cartão<input id="cardNumber" placeholder="0000 0000 0000 0000"></label>
+        <button class="button" type="submit">Confirmar pedido</button>
+        <p id="paymentMessage" class="message" role="status"></p>
+      </form>
+      <aside class="pet-form"><h2>Resumo</h2><div id="paymentSummary"></div><a href="carrinho.html">← Voltar ao carrinho</a></aside>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

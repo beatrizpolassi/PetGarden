@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+<header class="topbar">
+  <a href="index.html" class="logo">🐾 pet<span>garden</span></a>
+
+  <form class="search-form" onsubmit="buscarProdutos(event)">
+    <input id="headerSearch" type="search" placeholder="O que seu pet precisa hoje?">
+    <button>🔍</button>
+  </form>
+
+  <nav class="top-actions">
+    <a href="login.html">👤 Entrar</a>
+    <a href="carrinho.html">🛒 <b id="cartCount">0</b></a>
+  </nav>
+</header>
+
+<nav class="menu">
+  <a href="index.html">Início</a>
+  <a href="produtos.html">Produtos</a>
+  <a href="servicos.html">Adestramento</a>
+  <a href="servicos.html">Serviços</a>
+  <a href="meus-pets.html">Meus Pets</a>
+  <a href="calculadora.html">Calculadora</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <small>CUIDADO PARA TODA A FAMÍLIA</small>
+      <h1>Tudo para quem<br><em>faz parte</em> da família</h1>
+      <p>
+        Produtos, serviços e carinho em um só lugar para deixar
+        a vida do seu pet ainda mais feliz.
+      </p>
+      <a href="produtos.html" class="button light">Conheça nossos produtos →</a>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="section-title">
+      <div>
+        <small>ENCONTRE POR PET</small>
+        <h2>Escolha um companheiro</h2>
+      </div>
+      <a href="produtos.html">Ver todos →</a>
+    </div>
+
+    <div class="pet-grid">
+      <a href="produtos.html?animal=Cachorro" class="pet-card">
+        <img src="https://images.pexels.com/photos/27522274/pexels-photo-27522274.jpeg?auto=compress&cs=tinysrgb&w=900">
+        <h3>Cachorro</h3>
+        <p>Cães →</p>
+      </a>
+
+      <a href="produtos.html?animal=Gato" class="pet-card">
+        <img src="https://images.unsplash.com/photo-1544464077-376d969d5b5c?auto=format&fit=crop&w=900&q=80">
+        <h3>Gato</h3>
+        <p>Gatos →</p>
+      </a>
+
+      <a href="produtos.html?animal=Pássaro" class="pet-card">
+        <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=900&q=80">
+        <h3>Pássaro</h3>
+        <p>Aves →</p>
+      </a>
+
+      <a href="produtos.html?animal=Peixe" class="pet-card">
+        <img src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=900&q=80">
+        <h3>Peixe</h3>
+        <p>Aquáticos →</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="service-banner">
+    <div>
+      <small>CUIDADO COMPLETO</small>
+      <h2>Mais carinho em cada visita.</h2>
+      <p>
+        Do banho à consulta, conte com quem trata seu pet
+        como parte da família.
+      </p>
+      <a href="servicos.html" class="button">Conheça os serviços</a>
+    </div>
+
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.747089304795!2d-46.6894168248906!3d-23.577525178788708!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce576d1b6136f3%3A0xd07acf864bcd7990!2sAv.%20Brig.%20Faria%20Lima%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1788271621937!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+  </section>
+</main>
+
+<!-- Adicione após a seção de categorias -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 30px 40px;">
+    <div style="background: linear-gradient(135deg, var(--roxo-medio), var(--roxo-claro)); border-radius: 16px; padding: 40px; text-align: center; border: 1px solid var(--lilas);">
+        <h2 style="color: var(--branco); font-size: 2rem; margin-bottom: 15px;">Descubra a quantidade ideal de ração</h2>
+        <p style="color: var(--lilas-claro); font-size: 1.1rem; margin-bottom: 20px;">
+            Calcule a porção diária perfeita para seu pet com base no peso, idade e atividade
+        </p>
+        <a href="calculadora.html" class="btn-primary">Calcular Agora →</a>
+    </div>
+</section>
+
+<footer>
+  <footer>
+    <div class="logo">Pet<span>Garden</span></div>
+    <p> Av. Faria Lima, 2402 - São Paulo/SP</p>
+    
+</footer>
+  <strong>Whatsapp (11) 99999-9999</span></strong>
+  <p>Cuidado que vira carinho.</p>
+  <p>© 2025 Pet Garden</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

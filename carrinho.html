@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho - Pet Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="logo">🐾 pet<span>garden</span></a>
+  <form class="search-form" onsubmit="buscarProdutos(event)">
+    <input id="headerSearch" type="search" placeholder="Buscar produtos">
+    <button>🔍</button>
+  </form>
+  <nav class="top-actions">
+    <a href="login.html">👤 Entrar</a>
+    <a href="carrinho.html">🛒 <b id="cartCount">0</b></a>
+  </nav>
+</header>
+
+<nav class="menu">
+  <a href="index.html">Início</a>
+  <a href="produtos.html">Produtos</a>
+  <a href="servicos.html">Serviços</a>
+  <a href="meus-pets.html">Meus Pets</a>
+</nav>
+
+<main class="container page">
+  <div class="page-title">
+    <small>SEU CARRINHO</small>
+    <h1>Pronto para<br><em>levar carinho?</em></h1>
+  </div>
+
+  <div class="cart-layout">
+    <section id="cartItems" class="cart-items"></section>
+
+    <aside class="summary-card">
+      <h2>Resumo do pedido</h2>
+
+      <label>
+        Digite seu CEP
+        <input id="zipCode" placeholder="00000-000">
+      </label>
+
+      <button class="text-button" onclick="calcularFrete()">
+        Calcular frete
+      </button>
+
+      <div class="summary-line">
+        <span>Subtotal</span>
+        <strong id="subtotal">R$ 0,00</strong>
+      </div>
+
+      <div class="summary-line">
+        <span>Frete</span>
+        <strong id="shipping">A calcular</strong>
+      </div>
+
+      <div class="summary-total">
+        <span>Total</span>
+        <strong id="total">R$ 0,00</strong>
+      </div>
+
+      <button class="button" onclick="finalizarPedido()">
+        Ir para pagamento →
+      </button>
+
+      <a href="produtos.html" class="continue-link">
+        ← Continuar comprando
+      </a>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <strong>pet<span>garden</span></strong>
+  <p>Cuidado que vira carinho.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

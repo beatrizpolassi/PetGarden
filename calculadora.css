@@ -1,0 +1,176 @@
+/* ===== CALCULADORA DE RAÇÃO ===== */
+.calculadora-container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.calculadora-card {
+    background: var(--roxo-medio);
+    border-radius: 16px;
+    padding: 30px;
+    border: 1px solid var(--roxo-claro);
+    margin-bottom: 20px;
+}
+
+.calculadora-card h2 {
+    color: var(--lilas);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.calculadora-card h3 {
+    color: var(--branco);
+    margin-bottom: 15px;
+}
+
+.calculadora-card label {
+    display: block;
+    color: var(--lilas-claro);
+    margin: 12px 0 6px;
+    font-weight: 600;
+}
+
+.calculadora-card select,
+.calculadora-card input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid var(--roxo-claro);
+    background: var(--roxo-escuro);
+    color: var(--branco);
+    outline: none;
+    font-size: 1rem;
+}
+
+.calculadora-card select option {
+    background: var(--roxo-medio);
+}
+
+.calculadora-card .btn-calcular {
+    background: var(--roxo-claro);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    width: 100%;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.calculadora-card .btn-calcular:hover {
+    background: var(--lilas);
+    transform: scale(1.02);
+}
+
+/* ===== RESULTADO DA CALCULADORA ===== */
+.resultado-container {
+    background: var(--roxo-escuro);
+    border-radius: 16px;
+    padding: 25px;
+    border: 2px solid var(--lilas);
+    margin-top: 20px;
+    display: none;
+}
+
+.resultado-container.visible {
+    display: block;
+    animation: fadeInResult 0.5s ease;
+}
+
+@keyframes fadeInResult {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.resultado-container .titulo {
+    color: var(--lilas);
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.resultado-container .quantidade {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--branco);
+    text-align: center;
+    padding: 10px;
+}
+
+.resultado-container .quantidade span {
+    color: var(--lilas);
+}
+
+.resultado-container .detalhes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.resultado-container .detalhe-item {
+    background: var(--roxo-medio);
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+}
+
+.resultado-container .detalhe-item .label {
+    color: var(--lilas-claro);
+    font-size: 0.85rem;
+}
+
+.resultado-container .detalhe-item .valor {
+    color: var(--branco);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* ===== TABELA DE REFERÊNCIA ===== */
+.tabela-referencia {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tabela-referencia th {
+    background: var(--roxo-claro);
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+.tabela-referencia td {
+    padding: 10px;
+    border-bottom: 1px solid var(--roxo-claro);
+    color: var(--lilas-claro);
+}
+
+.tabela-referencia tr:hover td {
+    background: var(--roxo-medio);
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    .resultado-container .detalhes {
+        grid-template-columns: 1fr;
+    }
+    
+    .resultado-container .quantidade {
+        font-size: 1.8rem;
+    }
+    
+    .tabela-referencia {
+        font-size: 0.85rem;
+    }
+    
+    .tabela-referencia th,
+    .tabela-referencia td {
+        padding: 6px 8px;
+    }
+}

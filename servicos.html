@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços - Pet Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="logo">🐾 pet<span>garden</span></a>
+
+  <form class="search-form" onsubmit="buscarProdutos(event)">
+    <input id="headerSearch" type="search" placeholder="Buscar produtos">
+    <button>🔍</button>
+  </form>
+
+  <nav class="top-actions">
+    <a href="login.html">👤 Entrar</a>
+    <a href="carrinho.html">🛒 <b id="cartCount">0</b></a>
+  </nav>
+</header>
+
+<nav class="menu">
+  <a href="index.html">Início</a>
+  <a href="produtos.html">Produtos</a>
+  <a href="servicos.html">Serviços</a>
+  <a href="meus-pets.html">Meus Pets</a>
+</nav>
+
+<main class="container page">
+  <div class="page-title">
+    <small>PET GARDEN CARE</small>
+    <h1>Escolha o cuidado<br><em>que seu pet precisa.</em></h1>
+    <p>Profissionais que entendem que cada pet tem seu próprio jeito.</p>
+  </div>
+
+  <div class="services-grid">
+    <article class="service-card">
+      <img src="https://images.pexels.com/photos/6130987/pexels-photo-6130987.jpeg?auto=compress&cs=tinysrgb&w=900">
+      <div>
+        <small>60 MINUTOS</small>
+        <h2>Banho e tosa</h2>
+        <p>Um cuidado completo para seu pet sair renovado.</p>
+        <strong>R$ 79,90</strong>
+        <a href="agendamento.html?servico=Banho%20e%20tosa" class="button small">Agendar →</a>
+      </div>
+    </article>
+
+    <article class="service-card">
+      <img src="https://images.pexels.com/photos/757455/pexels-photo-757455.jpeg?auto=compress&cs=tinysrgb&w=900">
+      <div>
+        <small>50 MINUTOS</small>
+        <h2>Adestramento</h2>
+        <p>Rotina mais leve, feliz e conectada para vocês.</p>
+        <strong>R$ 120,00</strong>
+        <a href="agendamento.html?servico=Adestramento" class="button small">Agendar →</a>
+      </div>
+    </article>
+
+    <article class="service-card">
+      <img src="https://images.pexels.com/photos/6235233/pexels-photo-6235233.jpeg?auto=compress&cs=tinysrgb&w=900">
+      <div>
+        <small>45 MINUTOS</small>
+        <h2>Consulta veterinária</h2>
+        <p>Atenção preventiva com quem entende de carinho.</p>
+        <strong>R$ 160,00</strong>
+        <a href="agendamento.html?servico=Consulta%20veterinária" class="button small">Agendar →</a>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <strong>pet<span>garden</span></strong>
+  <p>Cuidado que vira carinho.</p>
+</footer>
+
+<!-- Botão flutuante -->
+<button onclick="abrirMapaCompleto()" style="position: fixed; bottom: 30px; right: 30px; background: var(--purple); color: white; border: none; border-radius: 50%; width: 60px; height: 60px; font-size: 28px; cursor: pointer; box-shadow: 0 4px 20px rgba(50,23,70,0.3); z-index: 999; transition: 0.3s;">
+    📍
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

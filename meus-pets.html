@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meus Pets - Pet Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="logo">🐾 pet<span>garden</span></a>
+  <form class="search-form" onsubmit="buscarProdutos(event)">
+    <input id="headerSearch" type="search" placeholder="Buscar produtos">
+    <button>🔍</button>
+  </form>
+  <nav class="top-actions">
+    <a href="login.html">👤 Entrar</a>
+    <a href="carrinho.html">🛒 <b id="cartCount">0</b></a>
+  </nav>
+</header>
+
+<nav class="menu">
+  <a href="index.html">Início</a>
+  <a href="produtos.html">Produtos</a>
+  <a href="servicos.html">Serviços</a>
+  <a href="meus-pets.html">Meus Pets</a>
+</nav>
+
+<main class="container page">
+  <div class="section-title">
+    <div>
+      <small>SEU CANTINHO</small>
+      <h1>Meus Pets</h1>
+    </div>
+
+    <button class="button" onclick="abrirFormularioPet()">
+      + Adicionar pet
+    </button>
+  </div>
+
+  <div id="petList" class="pets-grid"></div>
+
+  <form id="petForm" class="form-card hidden" onsubmit="salvarPet(event)">
+    <h2>Adicionar novo pet</h2>
+
+    <label>
+      Nome
+      <input id="petName" required placeholder="Ex: Thor">
+    </label>
+
+    <label>
+      Espécie
+      <select id="petSpecies" required>
+        <option value="Cachorro">Cachorro</option>
+        <option value="Gato">Gato</option>
+        <option value="Pássaro">Pássaro</option>
+        <option value="Peixe">Peixe</option>
+      </select>
+    </label>
+
+    <label>
+      Raça
+      <input id="petBreed" required placeholder="Ex: Labrador">
+    </label>
+
+    <label>
+      Idade
+      <input id="petAge" required placeholder="Ex: 2 anos">
+    </label>
+
+    <label>
+      Porte
+      <select id="petSize">
+        <option>Pequeno</option>
+        <option selected>Médio</option>
+        <option>Grande</option>
+      </select>
+    </label>
+
+    <button class="button">Salvar pet</button>
+  </form>
+</main>
+
+<footer>
+  <strong>pet<span>garden</span></strong>
+  <p>Cuidado que vira carinho.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

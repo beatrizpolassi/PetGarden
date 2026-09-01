@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos - Pet Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="logo">🐾 pet<span>garden</span></a>
+
+  <form class="search-form" onsubmit="buscarProdutos(event)">
+    <input id="headerSearch" type="search" placeholder="Buscar produtos">
+    <button>🔍</button>
+  </form>
+
+  <nav class="top-actions">
+    <a href="login.html">👤 Entrar</a>
+    <a href="carrinho.html">🛒 <b id="cartCount">0</b></a>
+  </nav>
+</header>
+
+<nav class="menu">
+  <a href="index.html">Início</a>
+  <a href="produtos.html">Produtos</a>
+  <a href="servicos.html">Serviços</a>
+  <a href="meus-pets.html">Meus Pets</a>
+</nav>
+
+<main class="container page">
+  <div class="page-title">
+    <small>CATÁLOGO PET GARDEN</small>
+    <h1>Produtos para<br><em>bons momentos.</em></h1>
+    <p>Escolhas feitas para cuidar, brincar e celebrar todos os dias.</p>
+  </div>
+
+  <div class="catalog">
+    <aside class="filters">
+      <div class="filter-header">
+        <h2>Filtros</h2>
+        <button onclick="limparFiltros()">Limpar</button>
+      </div>
+
+      <h3>Animal</h3>
+      <label><input type="checkbox" value="Cachorro" onchange="filtrarProdutos()"> Cachorro</label>
+      <label><input type="checkbox" value="Gato" onchange="filtrarProdutos()"> Gato</label>
+      <label><input type="checkbox" value="Pássaro" onchange="filtrarProdutos()"> Pássaro</label>
+      <label><input type="checkbox" value="Peixe" onchange="filtrarProdutos()"> Peixe</label>
+
+      <h3>Porte</h3>
+      <label><input type="checkbox" value="Pequeno" onchange="filtrarProdutos()"> Pequeno</label>
+      <label><input type="checkbox" value="Médio" onchange="filtrarProdutos()"> Médio</label>
+      <label><input type="checkbox" value="Grande" onchange="filtrarProdutos()"> Grande</label>
+
+      <h3>Idade</h3>
+      <label><input type="checkbox" value="Filhote" onchange="filtrarProdutos()"> Filhote</label>
+      <label><input type="checkbox" value="Adulto" onchange="filtrarProdutos()"> Adulto</label>
+      <label><input type="checkbox" value="Idoso" onchange="filtrarProdutos()"> Idoso</label>
+
+      <h3>Categoria</h3>
+      <label><input type="checkbox" value="Ração" onchange="filtrarProdutos()"> Ração</label>
+      <label><input type="checkbox" value="Brinquedos" onchange="filtrarProdutos()"> Brinquedos</label>
+      <label><input type="checkbox" value="Higiene" onchange="filtrarProdutos()"> Higiene</label>
+      <label><input type="checkbox" value="Acessórios" onchange="filtrarProdutos()"> Acessórios</label>
+    </aside>
+
+    <section class="products-area">
+      <div class="products-top">
+        <span id="resultCount">Produtos disponíveis</span>
+        <input
+          id="productSearch"
+          type="search"
+          placeholder="Buscar produto"
+          oninput="filtrarProdutos()"
+        >
+      </div>
+
+      <div id="productsGrid" class="products-grid"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <strong>pet<span>garden</span></strong>
+  <p>Cuidado que vira carinho.</p>
+  <p>© 2025 Pet Garden</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

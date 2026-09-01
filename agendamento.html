@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendamento - Pet Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="logo">🐾 pet<span>garden</span></a>
+  <form class="search-form" onsubmit="buscarProdutos(event)">
+    <input id="headerSearch" type="search" placeholder="Buscar produtos">
+    <button>🔍</button>
+  </form>
+  <nav class="top-actions">
+    <a href="login.html">👤 Entrar</a>
+    <a href="carrinho.html">🛒 <b id="cartCount">0</b></a>
+  </nav>
+</header>
+
+<nav class="menu">
+  <a href="index.html">Início</a>
+  <a href="produtos.html">Produtos</a>
+  <a href="servicos.html">Serviços</a>
+  <a href="meus-pets.html">Meus Pets</a>
+</nav>
+
+<main class="container page">
+  <div class="page-title">
+    <small>UM MOMENTO PARA VOCÊS</small>
+    <h1>Agendamento</h1>
+    <p>Escolha um horário tranquilo para cuidar de quem você ama.</p>
+  </div>
+
+  <form class="booking-form" onsubmit="confirmarAgendamento(event)">
+    <h2>Reserve seu horário</h2>
+
+    <label>
+      Serviço
+      <select id="bookingService" required>
+        <option value="">Selecione um serviço</option>
+        <option>Banho e tosa</option>
+        <option>Adestramento</option>
+        <option>Consulta veterinária</option>
+      </select>
+    </label>
+
+    <label>
+      Pet
+      <select id="bookingPet" required></select>
+    </label>
+
+    <div class="two-columns">
+      <label>
+        Data
+        <input id="bookingDate" type="date" required>
+      </label>
+
+      <label>
+        Horário
+        <select id="bookingTime" required>
+          <option value="">Escolha</option>
+          <option>09:00</option>
+          <option>11:00</option>
+          <option>14:00</option>
+          <option>16:00</option>
+        </select>
+      </label>
+    </div>
+
+    <label>
+      Informações adicionais
+      <textarea id="bookingNotes" placeholder="Conte algo importante para o cuidado..."></textarea>
+    </label>
+
+    <button class="button">Confirmar agendamento →</button>
+  </form>
+
+  <section class="address-card">
+    <h2>Nosso endereço</h2>
+    <p>Av. Faria Lima, 2402 - São Paulo/SP</p>
+    <p>São Paulo - SP</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.747089304795!2d-46.6894168248906!3d-23.577525178788708!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce576d1b6136f3%3A0xd07acf864bcd7990!2sAv.%20Brig.%20Faria%20Lima%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1788271621937!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </section>
+</main>
+
+<footer>
+  <strong>pet<span>garden</span></strong>
+  <p>Cuidado que vira carinho.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

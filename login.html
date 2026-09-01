@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar - Pet Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="auth-page">
+  <section class="auth-intro">
+    <a href="index.html" class="logo">🐾 pet<span>garden</span></a>
+    <h1>Bem-vindo ao<br><em>seu jardim.</em></h1>
+    <p>Um espaço feito para cuidar de quem deixa a vida mais bonita.</p>
+  </section>
+
+  <section class="auth-box">
+    <small>PET GARDEN</small>
+    <h2 id="authTitle">Que bom ter você aqui.</h2>
+    <p id="authDescription">
+      Entre para acessar seus pets, agendamentos e pedidos.
+    </p>
+
+    <form onsubmit="autenticar(event)">
+      <input id="authName" class="register-field hidden" placeholder="Seu nome">
+      <input id="authEmail" type="email" required placeholder="E-mail">
+      <input id="authPassword" type="password" required placeholder="Senha">
+
+      <button class="button" id="authButton">
+        Entrar →
+      </button>
+    </form>
+
+    <button class="switch-button" onclick="alternarAuth()">
+      Ainda não tenho uma conta
+    </button>
+
+    <p id="authMessage"></p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
